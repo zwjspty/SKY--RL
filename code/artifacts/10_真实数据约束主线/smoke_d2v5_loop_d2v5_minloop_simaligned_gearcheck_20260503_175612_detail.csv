@@ -1,0 +1,3 @@
+seed,actionIndex,requestedK,lpfHz,hpfHz,actualMeanK,actualMedianK,actualMinK,actualMaxK,targetDutyPct,switchCount,tvK,rmsAcc,rmsVelocity,maxBandVelocity,rmsForce,rowConnectionPass,strictFixedPass
+4441,1,50,3,1.5,50,50,50,50,100,0,0,1.87546807147108e-05,1.06388100621982e-06,8.69074185619411e-07,14.8973745695207,1,1
+4441,2,100,2.1,1.5,100,100,100,100,100,0,0,1.77551616098873e-05,7.2665949311427e-07,5.04607966212975e-07,19.1119970797942,1,1

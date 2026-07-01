@@ -1,0 +1,9 @@
+component,class,weight,meanNormalizedSq,contribution
+acc,vibration,0.1,0.728665109457285,0.0728665109457285
+bandLow,vibration,0.6,0.592413093323176,0.355447855993906
+bandMid,vibration,1.4,0.750355417782271,1.05049758489518
+bandHigh,vibration,0.3,0.4234462519435,0.12703387558305
+force,effort,0.006,0.187951244783179,0.00112770746869907
+switch,effort,0.08,0,0
+dwell,effort,0.16,0,0
+trend,effort,0.08,0,0

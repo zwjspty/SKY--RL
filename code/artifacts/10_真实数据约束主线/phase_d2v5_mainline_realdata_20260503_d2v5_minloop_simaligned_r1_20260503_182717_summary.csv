@@ -1,0 +1,3 @@
+runLabel,longVelGapPct,longVcGapPct,longForceReductionPct,holdoutVelGapPct,holdoutVcGapPct,holdoutForceReductionPct,longScreenPass,holdoutScreenPass,longFinalPass,holdoutFinalPass,compositeScreenPass,compositeFinalPass,fallbackTriggered,selected
+main,1.52138375334892,2.61307743565519,6.48410906509252,2.13977120024708,3.60327407759806,5.07358091252409,1,0,0,0,0,0,1,0
+fallback,5.76900961921983,7.40003003009823,8.91881309344316,5.82887330119111,7.72680869610127,6.8397908522079,1,1,1,0,1,0,1,1

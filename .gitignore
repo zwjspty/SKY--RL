@@ -1,0 +1,36 @@
+# MATLAB / Simulink generated files
+*.asv
+*.autosave
+*.m~
+*.slxc
+slprj/
+sccprj/
+*.mex*
+*.p
+
+# Large binary experiment artifacts
+*.mat
+*.fig
+
+# MATLAB caches and temporary outputs
+codegen/
+cache/
+tmp/
+temp/
+*.log
+*.bak
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Keep lightweight report artifacts
+!*.md
+!*.csv
+!*.png
+!*.m
+!*.slx
+!README.md

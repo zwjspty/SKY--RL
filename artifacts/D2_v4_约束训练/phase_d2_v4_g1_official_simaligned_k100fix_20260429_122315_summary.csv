@@ -1,0 +1,2 @@
+group_id,use_gate_penalty,normal_dwell_sec,rescue_dwell_sec,long_vel_gap_pct,long_vc_gap_pct,long_force_reduction_pct,long_pass,holdout_vel_gap_pct,holdout_vc_gap_pct,holdout_force_reduction_pct,holdout_pass,pass_all
+G1_base,1,0.4,0.15,17.8550550050699,15.5363279919061,7.75276245785199,0,19.7425235677005,21.4922090485419,9.24638722491568,0,0
